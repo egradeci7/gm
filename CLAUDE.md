@@ -20,3 +20,7 @@ python3 tools/crypt.py dec index.html /tmp/gm-src.html     # sorgente in chiaro 
 python3 tools/crypt.py enc /tmp/gm-src.html index.html
 git add -A && git commit -m "Versione X.Y" && git push
 ```
+
+## Anteprima su claude.ai
+Dopo ogni blocco ripubblicare anche l'anteprima privata (artifact slug `b2294f1c-2b86-45d2-98b8-ac92faf345bb`):
+la stessa pagina in chiaro, con `<meta name="claude:search" ...>` dopo `<title>`. È visibile solo al proprietario: non condividerla.
