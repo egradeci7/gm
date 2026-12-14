@@ -30,10 +30,10 @@ la stessa pagina in chiaro, con `<meta name="claude:search" ...>` dopo `<title>`
 ## Correzioni dell'utente (prevalgono sul testo del manuale)
 - Indometacina nella pericardite: ogni 8 ore (il manuale riporta 9).
 - Morfina: la fiala è da 10 mg; nello scompenso acuto ½ fiala (5 mg) EV, SC o IM in un'unica riga.
-- Paracetamolo adulto: massimo 3 g nelle 24 ore, una dose ogni 6–8 ore (vale per tutte le schede).
+- Paracetamolo adulto e sopra i 12 anni: massimo 3 g nelle 24 ore, una dose ogni 6–8 ore (vale per tutte le schede).
 - Paracetamolo pediatrico, massimo nelle 24 ore: 60 mg/kg sotto i 3 mesi, 80 mg/kg 3–12 mesi, 100 mg/kg sopra i 12 mesi (schema di p. 110).
 - Asma ≤ 5 anni, forma lieve-moderata: salbutamolo 2–6 puff ogni 20 minuti nella prima ora.
 - Scabbia: permetrina ripetibile dopo 7 giorni (testo, non la tabella). Pediculosi: malathion ripetuto dopo 8 giorni se serve (testo, non la tabella).
 - Scarlattina > 40 kg: amoxicillina/clavulanico 875 + 125 mg 2 volte/die (il manuale scrive mg/kg/die, refuso).
-- Impetigine nell'adulto: amoxicillina/clavulanico 1 g 3 volte/die; claritromicina 250 mg ogni 12 ore per 7–14 giorni.
+- Impetigine nell'adulto: amoxicillina/clavulanico 1 g 3 volte/die per 7–14 giorni; claritromicina 250 mg ogni 12 ore per 7–14 giorni.
 - Tolti su richiesta dell'utente (non reinserire): idrocortisone nel parto precipitoso; terlipressina; adrenalina SC nelle punture d'insetto (adulto e bambino: rimando all'adrenalina IM); metamizolo nella convulsione febbrile; rimando alla tabella oppioidi per fentanyl/buprenorfina/tramadolo/codeina; megestrolo; budesonide nel COVID; anticorpi monoclonali COVID; trimetoprim/sulfametossazolo nella prostatite.
