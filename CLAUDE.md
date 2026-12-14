@@ -9,6 +9,7 @@ Pubblicato su GitHub Pages, cifrato con password.
 - Ogni blocco farmaco finisce con una riga `{src:'Manuale, pp. X–Y'}`.
 - Non modificare header, footer, interfaccia, colori (verde; "© 2026 LOKI" viola).
 - A ogni aggiornamento: alzare numero di versione e data sia nell'header (`.ver`) sia nel footer, e il nome cache in `sw.js`.
+- Escluso su richiesta dell'utente: tutto il capitolo Primo intervento (pp. 202–227), comprese le dosi pediatriche dei morsi.
 - Lavoro a blocchi: prima piano (apparati/sistemi + pagine), conferma dell'utente, poi 2-3 schede per blocco, fermandosi dopo ogni blocco.
 
 ## Flusso tecnico
