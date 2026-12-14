@@ -1,0 +1,22 @@
+# gm – istruzioni per lavorare su questa repo
+
+Sito personale "gm" (guardia medica) di Egest, gemello di egradeci7/sopravvivenza_farmaci.
+Pubblicato su GitHub Pages, cifrato con password.
+
+## Regole fisse
+- `index.html` è SOLO la pagina cifrata. Il sorgente in chiaro non va mai nella repo, né il PDF del manuale (vedi .gitignore).
+- Contenuti clinici (farmaci, indicazioni, dosaggi): solo dal manuale PDF che l'utente allega in chat. Nessuna altra fonte. Dato mancante → "Non indicato nel manuale".
+- Ogni blocco farmaco finisce con una riga `{src:'Manuale, pp. X–Y'}`.
+- Non modificare header, footer, interfaccia, colori (verde; "© 2026 LOKI" viola).
+- A ogni aggiornamento: alzare numero di versione e data sia nell'header (`.ver`) sia nel footer, e il nome cache in `sw.js`.
+- Lavoro a blocchi: prima piano (apparati/sistemi + pagine), conferma dell'utente, poi 2-3 schede per blocco, fermandosi dopo ogni blocco.
+
+## Flusso tecnico
+La password la fornisce l'utente in chat; non scriverla in nessun file.
+```
+export GM_PW='...'
+python3 tools/crypt.py dec index.html /tmp/gm-src.html     # sorgente in chiaro (fuori dalla repo)
+# modificare /tmp/gm-src.html: capitoli nella sezione CAPITOLI dello script (formato descritto nei commenti)
+python3 tools/crypt.py enc /tmp/gm-src.html index.html
+git add -A && git commit -m "Versione X.Y" && git push
+```

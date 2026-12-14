@@ -1,0 +1,7 @@
+*.pdf
+*.xlsx
+*.xls
+src/
+*-src.html
+test/
+__pycache__/
