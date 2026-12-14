@@ -35,4 +35,5 @@ la stessa pagina in chiaro, con `<meta name="claude:search" ...>` dopo `<title>`
 - Asma ≤ 5 anni, forma lieve-moderata: salbutamolo 2–6 puff ogni 20 minuti nella prima ora.
 - Scabbia: permetrina ripetibile dopo 7 giorni (testo, non la tabella). Pediculosi: malathion ripetuto dopo 8 giorni se serve (testo, non la tabella).
 - Scarlattina > 40 kg: amoxicillina/clavulanico 875 + 125 mg 2 volte/die (il manuale scrive mg/kg/die, refuso).
+- Impetigine nell'adulto: amoxicillina/clavulanico 1 g 3 volte/die; claritromicina 250 mg ogni 12 ore per 7–14 giorni.
 - Tolti su richiesta dell'utente (non reinserire): idrocortisone nel parto precipitoso; terlipressina; adrenalina SC nelle punture d'insetto (adulto e bambino: rimando all'adrenalina IM); metamizolo nella convulsione febbrile; rimando alla tabella oppioidi per fentanyl/buprenorfina/tramadolo/codeina; megestrolo; budesonide nel COVID; anticorpi monoclonali COVID; trimetoprim/sulfametossazolo nella prostatite.
