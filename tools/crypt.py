@@ -11,7 +11,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def key(pw, salt): return hashlib.pbkdf2_hmac('sha256', pw.encode(), salt, IT, 32)
 
 def enc(src, dst, pw):
-    salt, iv = os.urandom(16), os.urandom(12)
+    # stesso SALT della versione pubblicata: il "Ricordami" sull'iPhone resta valido dopo ogni aggiornamento.
+    # L'IV invece è sempre nuovo (obbligatorio con AES-GCM).
+    salt = None
+    if os.path.exists(dst):
+        m = re.search(r"SALT='([^']*)'", open(dst, encoding='utf-8').read())
+        if m: salt = base64.b64decode(m.group(1))
+    salt, iv = salt or os.urandom(16), os.urandom(12)
     ct = AESGCM(key(pw, salt)).encrypt(iv, open(src, 'rb').read(), None)
     tpl = open(os.path.join(HERE, 'wrapper.html'), encoding='utf-8').read()
     b = lambda x: base64.b64encode(x).decode()
