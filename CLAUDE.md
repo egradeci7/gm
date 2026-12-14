@@ -10,6 +10,7 @@ Pubblicato su GitHub Pages, cifrato con password.
 - Non modificare header, footer, interfaccia, colori (verde; "© 2026 LOKI" viola).
 - A ogni aggiornamento: alzare numero di versione e data sia nell'header (`.ver`) sia nel footer, e il nome cache in `sw.js`.
 - Escluso su richiesta dell'utente: tutto il capitolo Primo intervento (pp. 202–227), comprese le dosi pediatriche dei morsi.
+- Numerazione versioni: parte da 1.x (la 0.6 è diventata 1.6); ogni pubblicazione +0.1.
 - Lavoro a blocchi: prima piano (apparati/sistemi + pagine), conferma dell'utente, poi 2-3 schede per blocco, fermandosi dopo ogni blocco.
 
 ## Flusso tecnico
