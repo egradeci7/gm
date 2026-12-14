@@ -25,3 +25,7 @@ git add -A && git commit -m "Versione X.Y" && git push
 ## Anteprima su claude.ai
 Dopo ogni blocco ripubblicare anche l'anteprima privata (artifact slug `b2294f1c-2b86-45d2-98b8-ac92faf345bb`):
 la stessa pagina in chiaro, con `<meta name="claude:search" ...>` dopo `<title>`. È visibile solo al proprietario: non condividerla.
+
+## Correzioni dell'utente (prevalgono sul testo del manuale)
+- Indometacina nella pericardite: ogni 8 ore (il manuale riporta 9).
+- Morfina: la fiala è da 10 mg; nello scompenso acuto ½ fiala (5 mg) EV, SC o IM in un'unica riga.
